@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Assets/icon-preview.png" width="128" alt="Canvas_DDL 图标">
+  <img src="docs/logo.png" width="128" alt="Canvas_DDL 图标">
 
   <h1>Canvas_DDL</h1>
 
