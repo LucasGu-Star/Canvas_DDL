@@ -6,6 +6,56 @@
 
 ---
 
+## 界面演示
+
+<table>
+  <tr>
+    <td width="330" valign="top" align="center">
+      <img src="docs/screenshots/01-menu.png" width="330" alt="菜单栏 DDL 清单与操作">
+    </td>
+    <td width="30"><br></td>
+    <td width="420" valign="top" align="center">
+      <img src="docs/screenshots/02-overdue.png" width="420" alt="已过期分栏与子菜单">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <b>① 菜单栏清单</b><br>
+      状态栏常驻显示最近截止的倒计时（图中为 <code>1h</code>）；点开按截止时间平铺全部未提交 DDL，今天 / 明天 / 已过期同时用文字和颜色圆点标出。条目右侧子菜单可直接「标记为已提交」「复制标题」「删除任务」。
+    </td>
+    <td></td>
+    <td valign="top" align="center">
+      <b>② 已过期折叠</b><br>
+      超过截止时间的任务收进「已过期」子菜单，不挤占当前待办；悬停子项仍能看清具体日期。图中右侧正展开这条过期任务，可直接标记或删除。
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="420" valign="top" align="center">
+      <img src="docs/screenshots/03-reminders.png" width="420" alt="导入到系统提醒事项">
+    </td>
+    <td width="30"><br></td>
+    <td width="300" valign="top" align="center">
+      <img src="docs/screenshots/04-settings.png" width="300" alt="设置窗口与三步新手引导">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <b>③ 同步到系统「提醒事项」</b><br>
+      点菜单「导入到提醒事项…」，把当前清单写进系统提醒事项：标题为「课程 · 任务」，截止时间同步并带同刻提醒，按紧急度设优先级；备注保留课程、截止时间、Canvas 链接和归属标记，重复导入只更新原条目，不会越导越多。
+    </td>
+    <td></td>
+    <td valign="top" align="center">
+      <b>④ 设置与新手引导</b><br>
+      首次启动自动弹出设置窗口，顶部用「三步同步 Canvas 日历」+ 两张截图指路（左：页面右下角 Calendar Feed；右：复制弹窗里的订阅链接）。下方可配置每日汇总时间、提前提醒档位、显示范围与登录时自动启动。
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 设计思路
 
 这个工具按最小权限原则实现，只依赖 Canvas 日历订阅，不接触账号密码，也不发起任何写操作：

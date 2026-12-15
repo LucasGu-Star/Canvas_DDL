@@ -341,6 +341,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         loadLocalTasks()
         rebuildDeadlines()
 
+        if ProcessInfo.processInfo.environment["CANVAS_DDL_SELFTEST_SETTINGS"] == "1" {
+            // 自检：不等钥匙串授权，直接打开设置窗口并截图
+            openSettings()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                self.snapshotSettings(to: "/tmp/canvas_ddl-settings-doc.png")
+            }
+        }
+
         if ProcessInfo.processInfo.environment["CANVAS_DDL_SELFTEST_TASK"] == "1" {
             // 无界面验证「添加任务」链路（放在钥匙串之前，避免被授权弹窗卡住）
             openAddTask()
@@ -364,12 +372,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                     state.save()
                     log("首次启动：弹出设置与新手引导")
                     self.openSettings()
-                }
-                if ProcessInfo.processInfo.environment["CANVAS_DDL_SELFTEST_SETTINGS"] == "1" {
-                    self.openSettings()
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
-                        self.snapshotSettings(to: "/tmp/canvas_ddl-settings-doc.png")
-                    }
                 }
                 if ProcessInfo.processInfo.environment["CANVAS_DDL_SELFTEST"] == "1" {
                     self.selfTestMenuDump()

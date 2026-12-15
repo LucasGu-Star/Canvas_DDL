@@ -87,8 +87,8 @@ extension AppDelegate {
             "3. 把链接粘贴到下方「Canvas 日历订阅链接」，点「保存并同步」。", width: 500))
 
         let guideRow = NSStackView(views: [
-            guideColumn("guide-calendar-feed", caption: "① 页面右下角点击 Calendar Feed", width: 230),
-            guideColumn("guide-copy-link", caption: "② 复制弹窗里的订阅链接", width: 250),
+            guideColumn("guide-calendar-feed", caption: "① 页面右下角点击 Calendar Feed", width: 228),
+            guideColumn("guide-copy-link", caption: "② 复制弹窗里的订阅链接", width: 228),
         ])
         guideRow.orientation = .horizontal
         guideRow.alignment = .top
