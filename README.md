@@ -1,8 +1,35 @@
-# Canvas_DDL
+<div align="center">
+  <img src="Assets/icon-preview.png" width="128" alt="Canvas_DDL 图标">
 
-香港城市大学（CityU）Canvas 的 macOS 菜单栏 DDL 提醒工具。本地构建、本地运行、只读。
+  <h1>Canvas_DDL</h1>
 
-菜单栏常驻显示最近一个截止日期还剩多久（`2d` / `5h` / `30m`），点开直接按截止时间平铺看清单，点条目直接跳到 Canvas 对应作业。
+  <p>香港城市大学（CityU）Canvas 的 macOS 菜单栏 DDL 提醒工具<br>本地构建 · 本地运行 · 只读权限</p>
+
+  <p>
+    <a href="https://www.apple.com/macos/"><img src="https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white" alt="macOS 13+"></a>
+    <a href="https://www.swift.org/"><img src="https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white" alt="Swift 5"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3DA639" alt="MIT License"></a>
+    <a href="#配置订阅链接"><img src="https://img.shields.io/badge/Canvas-Calendar%20Feed-00A8E8" alt="Canvas Calendar Feed"></a>
+  </p>
+
+  <p>
+    <a href="#项目介绍">项目介绍</a> ·
+    <a href="#界面演示">界面演示</a> ·
+    <a href="#功能">功能</a> ·
+    <a href="#设计思路">设计思路</a> ·
+    <a href="#安装">安装</a> ·
+    <a href="#配置订阅链接">配置订阅链接</a> ·
+    <a href="#已知限制">已知限制</a>
+  </p>
+</div>
+
+---
+
+## 项目介绍
+
+**Canvas_DDL** 是一个常驻 macOS 菜单栏的 CityU Canvas DDL 提醒工具：状态栏显示最近一个截止时间还剩多久（`2d` / `5h` / `30m`），点开就是按截止时间平铺的全部未提交清单，点条目直达 Canvas 对应作业。
+
+它只使用 Canvas 的**日历订阅链接**（`.ics`）这一个只读入口：不需要账号密码，不保存 API token，不发起任何写操作；订阅链接存在本机钥匙串，设置与任务都留在你的 Mac 上。还可以把清单同步到系统「提醒事项」，并在标记已提交时自动清理由自己导入的条目。
 
 ---
 
