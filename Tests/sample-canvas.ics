@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Instructure//Canvas LMS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CityU Canvas
+BEGIN:VTIMEZONE
+TZID:Asia/Hong_Kong
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:HKT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261124T235900
+DTEND;TZID=Asia/Hong_Kong:20261124T235900
+SUMMARY:Essay 1
+DESCRIPTION:Due date for Essay 1\nCourse: ABC101 (L01)
+UID:event-assignment-100001
+URL:https://canvas.cityu.edu.hk/courses/1234/assignments/5678
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261125T155900Z
+DTEND:20261125T155900Z
+SUMMARY:Lab Report 3
+DESCRIPTION:Due date for Lab Report 3
+UID:event-assignment-100002
+URL:https://canvas.cityu.edu.hk/courses/1235/assignments/5679
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Project Proposal
+DESCRIPTION:Final proposal submission
+UID:event-assignment-100003
+URL:https://canvas.cityu.edu.hk/courses/1236/assignments/5680
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261128T120000
+SUMMARY:Midterm Quiz covering weeks 1\, 2\, and 3 with a very long title that Canvas will fold across mu
+ ltiple physical lines
+DESCRIPTION:Due date for quiz\nCourse: CS2300
+UID:event-quiz-100004
+URL:https://canvas.cityu.edu.hk/courses/1237/quizzes/99
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261129T090000
+SUMMARY:Cancelled Workshop
+DESCRIPTION:This event was cancelled
+STATUS:CANCELLED
+UID:event-assignment-100005
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261130T180000
+SUMMARY:Group Presentation (GE2402)
+DESCRIPTION:Group presentation slot
+UID:event-assignment-100006
+URL:https://canvas.cityu.edu.hk/courses/1238/assignments/5681
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261124T235900
+DTEND;TZID=Asia/Hong_Kong:20261124T235900
+SUMMARY:Essay 1
+DESCRIPTION:Due date for Essay 1\nCourse: ABC101 (L01)
+UID:event-assignment-100001
+URL:https://canvas.cityu.edu.hk/courses/1234/assignments/5678
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No Date Event Should Be Skipped
+UID:event-assignment-100007
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Hong_Kong:20261201T235900
+SUMMARY:Reading Response
+DESCRIPTION:No course information here
+UID:event-assignment-100008
+END:VEVENT
+END:VCALENDAR
