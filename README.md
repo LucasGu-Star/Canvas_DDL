@@ -83,6 +83,19 @@
 
 ---
 
+## 项目反馈
+
+<p align="center">
+  <img src="docs/feedback-qr.png" width="260" alt="Canvas_DDL 项目反馈群二维码">
+</p>
+
+<p align="center">
+  微信扫码加入「Canvas_DDL 项目反馈」群，欢迎反馈问题或提出建议。<br>
+  群二维码 7 天内有效（本图至 12 月 23 日前）；若已过期，欢迎在 <a href="https://github.com/LucasGu-Star/Canvas_DDL/issues">Issues</a> 留言提醒我更新。
+</p>
+
+---
+
 ## 设计思路
 
 这个工具按最小权限原则实现，只依赖 Canvas 日历订阅，不接触账号密码，也不发起任何写操作：
